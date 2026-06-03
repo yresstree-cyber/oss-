@@ -25,3 +25,5 @@ predictions = model.predict(X_test)
 accuracy = accuracy_score(y_test, predictions)
 
 print(f"{accuracy * 100:.2f}%")
+
+# 과제 완료
